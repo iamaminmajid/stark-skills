@@ -1,4 +1,4 @@
-# <img src="assets/icon.svg" alt="" width="32" height="32" align="top"> Stark Skills
+# <img src="assets/icon.svg" alt="" width="36" height="36" align="absmiddle"> Stark Skills
 
 Single-purpose engineering skills for AI coding agents, written to the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`). They work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that support the format.
 
