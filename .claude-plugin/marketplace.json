@@ -1,5 +1,5 @@
 {
-  "name": "starkskills",
+  "name": "stark-skills",
   "description": "Single-purpose engineering skills for AI coding agents, by amin.",
   "owner": {
     "name": "amin",
@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "starkskills",
+      "name": "stark-skills",
       "source": "./",
       "description": "Single-purpose engineering skills for AI coding agents."
     }

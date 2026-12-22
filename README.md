@@ -1,4 +1,4 @@
-# <img src="assets/logo.svg" alt="" width="44" height="51" align="absmiddle"> StarkSkills
+# <img src="assets/logo.svg" alt="" width="44" height="51" align="absmiddle"> Stark Skills
 
 Single-purpose engineering skills for AI coding agents, written to the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`). They work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that support the format.
 
@@ -19,7 +19,7 @@ Planned: authentication, database migrations, LLM/RAG integrations (each as its 
 
 ```
 /plugin marketplace add iamaminmajid/stark-skills
-/plugin install starkskills@starkskills
+/plugin install stark-skills@stark-skills
 ```
 
 ### Any other agent
@@ -42,7 +42,7 @@ Agent support and paths change; check your tool's docs if a skill isn't picked u
 ## Adding a skill
 
 1. Create `skills/stark-<name>/SKILL.md`. The folder name and the `name` field must match (spec rule), and every skill uses the `stark-` prefix so it stays recognisable when installed on its own.
-2. Frontmatter: `name`, `description` (what it does and when to use it, max 1024 chars), and `metadata` with `collection: starkskills` and a `version`. Avoid agent-specific fields so the skill stays portable.
+2. Frontmatter: `name`, `description` (what it does and when to use it, max 1024 chars), and `metadata` with `collection: stark-skills` and a `version`. Avoid agent-specific fields so the skill stays portable.
 3. Keep `SKILL.md` under 500 lines and put detail in `references/`, linked with relative paths.
 4. Validate: `skills-ref validate skills/stark-<name>`.
 5. Add it to the table above.
@@ -50,6 +50,8 @@ Agent support and paths change; check your tool's docs if a skill isn't picked u
 ## Author
 
 Built by amin: [aminmajid.com](https://aminmajid.com) · GitHub [@iamaminmajid](https://github.com/iamaminmajid)
+
+This is an independent project. It is not affiliated with Stark, the accessibility company.
 
 ## License
 

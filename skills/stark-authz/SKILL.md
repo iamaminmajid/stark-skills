@@ -3,7 +3,7 @@ name: stark-authz
 description: Design, build or review authorization - roles, permissions, RBAC, resource ownership and tenant isolation - with checks that are fast and hard to forget. Use this whenever the user adds roles or permissions, builds admin, team, organization or multi-tenant features, asks who can see or do what, protects an endpoint, mentions RBAC, access control, IDOR, privilege escalation or data leaking between customers, or says permission checks are slow, even if they never say "authorization".
 license: MIT
 metadata:
-  collection: starkskills
+  collection: stark-skills
   author: amin (github.com/iamaminmajid, aminmajid.com)
   version: "0.1.0"
 ---
