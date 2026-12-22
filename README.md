@@ -9,8 +9,9 @@ Each skill does one thing and only loads when the task needs it, so installing a
 | Skill | What it does |
 |---|---|
 | [`stark-api`](skills/stark-api/SKILL.md) | Build or review API endpoints that survive retries, concurrency, partial failures and bad input: idempotency, race conditions, transactions and outbox, outbound call resilience, error model, pagination, rate limiting, observability, failure-case tests. |
+| [`stark-authz`](skills/stark-authz/SKILL.md) | Design, build or review roles and permissions: scoped RBAC, tenant isolation, fast permission checks, query-level filtering, safe caching and revocation, privilege escalation, edge cases, denial tests. Includes Prisma, Drizzle and TypeORM patterns. |
 
-Planned: auth, database migrations, LLM/RAG integrations (each as its own skill).
+Planned: authentication, database migrations, LLM/RAG integrations (each as its own skill).
 
 ## Install
 
