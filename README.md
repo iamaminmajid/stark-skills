@@ -10,8 +10,10 @@ Each skill does one thing and only loads when the task needs it, so installing a
 |---|---|
 | [`stark-api`](skills/stark-api/SKILL.md) | Build or review API endpoints that survive retries, concurrency, partial failures and bad input: idempotency, race conditions, transactions and outbox, outbound call resilience, error model, pagination, rate limiting, observability, failure-case tests. |
 | [`stark-authz`](skills/stark-authz/SKILL.md) | Design, build or review roles and permissions: scoped RBAC, tenant isolation, fast permission checks, query-level filtering, safe caching and revocation, privilege escalation, edge cases, denial tests. Includes Prisma, Drizzle and TypeORM patterns. |
+| [`stark-jobs`](skills/stark-jobs/SKILL.md) | Build, review or debug queues, workers and cron: duplicates, crashes, leases, retries, deploys, daylight saving, missed runs and silent failures. Includes a tested Postgres queue and the traps in BullMQ and pg-boss. |
+| [`stark-seed`](skills/stark-seed/SKILL.md) | Generate dummy data that covers every case the app can be in: all states, roles, empty and full lists, odd text and edge dates, with an automatic check for gaps. Repeatable, safe to run, and entirely invented. |
 
-Planned: authentication, database migrations, LLM/RAG integrations (each as its own skill).
+Planned: observability, RAG, LLM integrations, database migrations, authentication (each as its own skill).
 
 ## Install
 
@@ -24,11 +26,11 @@ Planned: authentication, database migrations, LLM/RAG integrations (each as its 
 
 ### Any other agent
 
-Download this repository, then copy the skills you want from `skills/` into your agent's skills directory, keeping the folder names. For example, to make both available to every agent that reads the shared folder:
+Download this repository, then copy the skills you want from `skills/` into your agent's skills directory, keeping the folder names. For example, to make all of them available to every agent that reads the shared folder:
 
 ```bash
 mkdir -p ~/.agents/skills
-cp -R skills/stark-api skills/stark-authz ~/.agents/skills/
+cp -R skills/stark-* ~/.agents/skills/
 ```
 
 | Agent | Project | Personal |

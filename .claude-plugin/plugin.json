@@ -1,8 +1,8 @@
 {
   "name": "stark-skills",
   "displayName": "Stark Skills",
-  "version": "0.3.1",
-  "description": "A set of single-purpose engineering skills for AI coding agents: APIs, authorization, and more to come.",
+  "version": "0.5.0",
+  "description": "A set of single-purpose engineering skills for AI coding agents: APIs, authorization, background jobs, seed data, and more to come.",
   "author": {
     "name": "amin",
     "url": "https://aminmajid.com"
