@@ -1,6 +1,7 @@
 {
-  "name": "stark-skills",
-  "version": "0.2.0",
+  "name": "starkskills",
+  "displayName": "StarkSkills",
+  "version": "0.3.0",
   "description": "A set of single-purpose engineering skills for AI coding agents: APIs, authorization, and more to come.",
   "author": {
     "name": "amin",

@@ -1,12 +1,13 @@
 {
-  "name": "stark-skills",
+  "name": "starkskills",
+  "description": "Single-purpose engineering skills for AI coding agents, by amin.",
   "owner": {
     "name": "amin",
     "url": "https://aminmajid.com"
   },
   "plugins": [
     {
-      "name": "stark-skills",
+      "name": "starkskills",
       "source": "./",
       "description": "Single-purpose engineering skills for AI coding agents."
     }

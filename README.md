@@ -1,4 +1,4 @@
-# <img src="assets/logo.svg" alt="" width="44" height="51" align="absmiddle"> Stark Skills
+# <img src="assets/logo.svg" alt="" width="44" height="51" align="absmiddle"> StarkSkills
 
 Single-purpose engineering skills for AI coding agents, written to the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`). They work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that support the format.
 
@@ -15,30 +15,21 @@ Planned: authentication, database migrations, LLM/RAG integrations (each as its 
 
 ## Install
 
-### Any agent (script)
-
-```bash
-git clone https://github.com/iamaminmajid/stark-skills.git
-cd stark-skills
-
-./install.sh                          # personal: ~/.claude/skills and ~/.agents/skills
-./install.sh --project ~/code/my-app  # one project: .claude/, .agents/ and .github/skills
-./install.sh --project . --copy       # copy instead of symlink, to commit into the repo
-./install.sh --only stark-api         # just one skill
-```
-
-Symlinks mean a `git pull` here updates every place the skills are installed.
-
 ### Claude Code (plugin)
 
 ```
 /plugin marketplace add iamaminmajid/stark-skills
-/plugin install stark-skills@stark-skills
+/plugin install starkskills@starkskills
 ```
 
-### Manually
+### Any other agent
 
-Copy a folder from `skills/` into your agent's skills directory, keeping the folder name.
+Download this repository, then copy the skills you want from `skills/` into your agent's skills directory, keeping the folder names. For example, to make both available to every agent that reads the shared folder:
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R skills/stark-api skills/stark-authz ~/.agents/skills/
+```
 
 | Agent | Project | Personal |
 |---|---|---|
@@ -51,7 +42,7 @@ Agent support and paths change; check your tool's docs if a skill isn't picked u
 ## Adding a skill
 
 1. Create `skills/stark-<name>/SKILL.md`. The folder name and the `name` field must match (spec rule), and every skill uses the `stark-` prefix so it stays recognisable when installed on its own.
-2. Frontmatter: `name`, `description` (what it does and when to use it, max 1024 chars), and `metadata` with `collection: stark-skills` and a `version`. Avoid agent-specific fields so the skill stays portable.
+2. Frontmatter: `name`, `description` (what it does and when to use it, max 1024 chars), and `metadata` with `collection: starkskills` and a `version`. Avoid agent-specific fields so the skill stays portable.
 3. Keep `SKILL.md` under 500 lines and put detail in `references/`, linked with relative paths.
 4. Validate: `skills-ref validate skills/stark-<name>`.
 5. Add it to the table above.
