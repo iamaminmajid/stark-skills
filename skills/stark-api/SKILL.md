@@ -1,6 +1,7 @@
 ---
 name: stark-api
 description: Design, build or review production-grade API endpoints that survive retries, concurrency, partial failures and bad input. Use this whenever the user is creating or changing a REST/HTTP or RPC endpoint, webhook handler, payment or order flow, or any write path, and whenever they mention idempotency, retries, duplicate requests, race conditions, double charges, locking, error handling, timeouts or "making the API robust", even if they don't ask for robustness explicitly.
+license: MIT
 metadata:
   collection: stark-skills
   author: amin (github.com/iamaminmajid, aminmajid.com)

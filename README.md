@@ -59,3 +59,7 @@ Agent support and paths change; check your tool's docs if a skill isn't picked u
 ## Author
 
 Built by amin: [aminmajid.com](https://aminmajid.com) · GitHub [@iamaminmajid](https://github.com/iamaminmajid)
+
+## License
+
+[MIT](LICENSE)

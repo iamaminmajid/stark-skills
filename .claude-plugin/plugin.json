@@ -7,5 +7,6 @@
     "url": "https://aminmajid.com"
   },
   "homepage": "https://github.com/iamaminmajid/stark-skills",
-  "repository": "https://github.com/iamaminmajid/stark-skills"
+  "repository": "https://github.com/iamaminmajid/stark-skills",
+  "license": "MIT"
 }
