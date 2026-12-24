@@ -17,21 +17,28 @@ Planned: observability, RAG, LLM integrations, database migrations, authenticati
 
 ## Install
 
-### Claude Code (plugin)
+### Any agent
+
+```bash
+npx skills add iamaminmajid/stark-skills
+```
+
+It asks which skills to install and for which agents. For a single skill, add its name:
+
+```bash
+npx skills add iamaminmajid/stark-skills --skill stark-api
+```
+
+### Claude Code plugin
 
 ```
 /plugin marketplace add iamaminmajid/stark-skills
 /plugin install stark-skills@stark-skills
 ```
 
-### Any other agent
+### Manually
 
-Download this repository, then copy the skills you want from `skills/` into your agent's skills directory, keeping the folder names. For example, to make all of them available to every agent that reads the shared folder:
-
-```bash
-mkdir -p ~/.agents/skills
-cp -R skills/stark-* ~/.agents/skills/
-```
+Download this repository and copy the folders you want from `skills/` into your agent's skills directory, keeping the folder names.
 
 | Agent | Project | Personal |
 |---|---|---|
